@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7f6">
+  <meta name="description" content="A little love universe made by Kartik for Vidhi Varma.">
+  <title>Our Little Universe — Kartik &amp; Vidhi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="sparkle-layer" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" data-page="home" aria-label="Our Little Universe home">
+      <span class="brand-heart">♡</span>
+      <span>our little universe</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav-link active" data-page="home">Our beginning</button>
+      <button class="nav-link" data-page="beauty">Her kingdom</button>
+      <button class="nav-link" data-page="journey">Our journey</button>
+      <button class="nav-link" data-page="letter">A letter</button>
+      <button class="nav-link" data-page="chaos">Cartoon chaos ✨</button>
+    </nav>
+    <div class="header-note"><span class="status-dot"></span> made with all my heart</div>
+  </header>
+
+  <main>
+    <section class="page active" id="home" aria-labelledby="home-title">
+      <div class="hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span>✦</span> a little something for my favourite person <span>✦</span></p>
+          <h1 id="home-title">Hey Vidhuuu! <span class="title-heart">♥</span><br><em>I Have Something</em><br>Special For You...</h1>
+          <p class="hero-subtitle">Somewhere between Jaipur and Mumbai, a boy fell hopelessly in love with a girl who became his entire universe.</p>
+          <div class="hero-actions">
+            <button class="button button-primary" data-page="beauty">Enter Our Little World <span>♡</span></button>
+            <button class="button button-quiet" id="dont-click">Don't Click Me 🙈</button>
+          </div>
+          <div class="hero-signoff"><span class="mini-avatar">K</span><span>your very smitten person, <b>Kartik</b></span><span class="tiny-spark">✧</span></div>
+        </div>
+        <div class="hero-art reveal" aria-label="Illustration of two cities connected by a heart">
+          <div class="sun"></div><div class="moon-star star-a">✦</div><div class="moon-star star-b">✧</div><div class="moon-star star-c">✦</div>
+          <span class="butterfly butterfly-one">🦋</span><span class="butterfly butterfly-two">🦋</span>
+          <span class="float-heart fh-one">♥</span><span class="float-heart fh-two">♡</span><span class="float-heart fh-three">♥</span>
+          <div class="art-cloud cloud-a"></div><div class="art-cloud cloud-b"></div>
+          <div class="city city-jaipur"><div class="city-label">JAIPUR <span>♡</span></div><div class="hawa-palace"><i></i><i></i><i></i><i></i><b>✧</b></div><div class="city-ground"></div></div>
+          <div class="city city-mumbai"><div class="city-label">MUMBAI <span>♡</span></div><div class="gateway"><div class="gateway-top"></div><div class="gateway-arch"></div></div><div class="skyscraper"></div><div class="city-ground"></div></div>
+          <svg class="love-route" viewBox="0 0 640 250" aria-hidden="true"><path d="M75 195 C180 30 460 30 565 195" /><path class="route-dash" d="M75 195 C180 30 460 30 565 195" /></svg>
+          <div class="route-heart">♥</div>
+          <div class="train" aria-hidden="true"><span>🚂</span><i></i><i></i></div>
+          <div class="character boy"><span class="character-face">☺</span><span class="character-hair"></span><span class="character-body">K</span><span class="character-caption">Kartik</span></div>
+          <div class="character girl"><span class="character-face">☺</span><span class="character-hair"></span><span class="character-body">V</span><span class="character-caption">Vidhi</span></div>
+          <div class="art-caption">a heart that knows the way home</div>
+          <button class="hidden-heart h1" aria-label="Discover a hidden heart">♥</button>
+          <button class="hidden-heart h2" aria-label="Discover a hidden heart">♥</button>
+        </div>
+      </div>
+
+      <section class="counter-card reveal">
+        <div class="counter-intro"><span class="counter-icon">♡</span><div><p class="eyebrow">our favourite little timeline</p><h2>10 Months of Us, <em>A Lifetime to Go.</em></h2></div></div>
+        <div class="counter" aria-live="polite">
+          <div><strong id="months">10</strong><span>months</span></div><i>:</i>
+          <div><strong id="days">—</strong><span>days</span></div><i>:</i>
+          <div><strong id="hours">—</strong><span>hours</span></div><i>:</i>
+          <div><strong id="minutes">—</strong><span>minutes</span></div><i>:</i>
+          <div><strong id="seconds">—</strong><span>seconds</span></div>
+        </div>
+        <label class="date-setting">Make the live counter yours <input type="date" id="start-date" aria-label="Relationship start date"></label>
+        <p id="counter-hint" class="counter-hint">Add your real start date to see every second together. I won't guess it. ♡</p>
+        <button class="hidden-heart h3" aria-label="Discover a hidden heart">♥</button>
+      </section>
+
+      <div class="notification-row reveal">
+        <span class="notification-icon">✦</span><p id="love-notification">Breaking News: Jaipur ka ek ladka Mumbai ki ek ladki ke pyaar mein officially pagal ho chuka hai.</p><span class="notification-spark">♡</span>
+      </div>
+
+      <section class="little-things reveal">
+        <p class="eyebrow">a few things i hope you always remember</p><h2>You're loved in all the <em>little ways, too.</em></h2>
+        <div class="little-things-grid">
+          <article><span>☀</span><h3>On ordinary days</h3><p>You make a regular day feel like it has a tiny golden sparkle hidden in it.</p></article>
+          <article><span>☾</span><h3>On the long nights</h3><p>Even from Jaipur, knowing you're out there makes the world feel a little less far away.</p></article>
+          <article><span>♡</span><h3>On every kind of day</h3><p>You don't have to be cheerful, perfect, or anything but yourself to matter to me.</p></article>
+        </div>
+      </section>
+
+      <section class="home-note reveal">
+        <p class="eyebrow">psst... there's a tiny secret</p>
+        <h2>Some things are sweeter when you find them.</h2>
+        <p>There are five little hearts hiding around this page. Find them all for a message that has been true from the very beginning.</p>
+        <div class="heart-progress"><span id="heart-count">0</span> / 5 hearts found <span class="progress-track"><i id="heart-progress"></i></span></div>
+        <button class="hidden-heart h4" aria-label="Discover a hidden heart">♥</button><button class="hidden-heart h5" aria-label="Discover a hidden heart">♥</button>
+      </section>
+    </section>
+
+    <section class="page" id="beauty" aria-labelledby="beauty-title">
+      <div class="page-heading reveal"><p class="eyebrow">a boutique curated for one very lovely girl</p><h1 id="beauty-title">Welcome to Your<br><em>Little Kingdom, Princess.</em></h1><p>Because the world deserves to know that Vidhi has expensive taste and the cutest smile.</p><span class="heading-flower">✿</span></div>
+      <div class="beauty-grid">
+        <article class="beauty-card gloss-card reveal">
+          <div class="card-topline"><span>01 / THE GLOSS BAR</span><span>✦</span></div><h2>Lip Gloss<br><em>Paradise</em></h2>
+          <p>Your smile is already prettier than every lip gloss in the world.</p>
+          <div class="gloss-display"><button class="gloss gloss-pink" aria-label="Pink lip gloss"><span></span></button><button class="gloss gloss-lilac" aria-label="Lavender lip gloss"><span></span></button><button class="gloss gloss-rose" aria-label="Rose lip gloss"><span></span></button><span class="shine">✦</span></div>
+          <div class="funny-tag">Vidhi ke lip gloss collection ko dekhkar lagta hai ek cosmetics shop kholni padegi.</div>
+        </article>
+        <article class="beauty-card nails-card reveal">
+          <div class="card-topline"><span>02 / THE NAIL STUDIO</span><span>♡</span></div><h2>A little art,<br><em>at your fingertips.</em></h2><p class="selection-note" id="nail-message">Pick a set, princess. Your hands deserve their own spotlight.</p>
+          <div class="nail-picker">
+            <button class="nail-option selected" data-nail="Pink glitter nails">✧<span>Pink glitter</span></button>
+            <button class="nail-option french" data-nail="French tips">♡<span>French tips</span></button>
+            <button class="nail-option hearts" data-nail="Heart-shaped nail art">♥<span>Little hearts</span></button>
+            <button class="nail-option chrome" data-nail="Chrome nails">✦<span>Chrome</span></button>
+            <button class="nail-option floral" data-nail="Cute floral nails">✿<span>Floral</span></button>
+          </div>
+          <div class="funny-tag">Nails itne perfect banwati ho, kabhi mere dil pe bhi permanent nail art kar do.</div>
+        </article>
+        <article class="beauty-card jewellery-card reveal">
+          <div class="card-topline"><span>03 / TREASURE BOX</span><span>✧</span></div><h2>Little things<br><em>that sparkle.</em></h2>
+          <button class="jewel-box" id="jewel-box" aria-expanded="false" aria-label="Open the jewellery box"><span class="box-lid"></span><span class="box-base">✧</span><span class="jewel-ring">◇</span><span class="jewel-necklace">♡</span><span class="jewel-earring">✧</span></button>
+          <p class="jewel-message" id="jewel-message">Tap the box to reveal its treasures.</p>
+          <p class="jewel-forever">One day, I hope to give you a ring that means forever.</p>
+          <div class="funny-tag">Abhi earrings aur necklace ka shauk hai, ek din mangalsutra bhi meri taraf se. 😂</div>
+        </article>
+        <article class="beauty-card makeup-card reveal">
+          <div class="card-topline"><span>04 / YOUR GLAM ROOM</span><span>✦</span></div><h2>Ready, set,<br><em>gorgeous.</em></h2>
+          <div class="makeup-shelf"><span class="makeup-item lipstick">💄<small>Lipstick</small></span><span class="makeup-item blush">🌸<small>Blush</small></span><span class="makeup-item mascara">🖤<small>Mascara</small></span><span class="makeup-item foundation">🧴<small>Base</small></span><span class="makeup-item shadow">🎨<small>Eyeshadow</small></span><span class="makeup-item highlighter">✨<small>Glow</small></span></div>
+          <p class="makeup-joke">Madam ka makeup budget unlimited aur boyfriend ka bank balance under maintenance.</p>
+          <div class="funny-tag">Makeup kit complete hai, bas boyfriend ko thoda attention de do.</div>
+        </article>
+      </div>
+      <div class="shopping-banner reveal"><span class="shopping-bag">🛍️</span><div><p class="eyebrow">your wish list, my future mission</p><h2>See something you love?</h2><p>Every pretty little thing belongs on your list.</p></div><button class="button button-primary" id="shopping-button">Add to Kartik's Shopping List <span>＋</span></button><span class="shopping-flower">✿</span></div>
+      <div class="beauty-love-note reveal"><span>✦</span><p>For the girl who can turn choosing a nail colour into a whole event, and somehow make even that adorable.</p><span>♡</span></div>
+    </section>
+
+    <section class="page" id="journey" aria-labelledby="journey-title">
+      <div class="journey-hero">
+        <div class="page-heading reveal"><p class="eyebrow">a little distance, an immeasurable love</p><h1 id="journey-title">Two Cities.<br><em>One Heart. One Beautiful Story.</em></h1><p>Distance separates our cities, never my feelings for you.</p></div>
+        <div class="map-card reveal">
+          <div class="map-grid"></div><span class="map-cloud mc1">☁</span><span class="map-cloud mc2">☁</span>
+          <svg class="map-route" viewBox="0 0 800 320" aria-label="Route connecting Jaipur and Mumbai"><path d="M120 85 C290 220 450 250 670 205"/><path class="map-route-dash" d="M120 85 C290 220 450 250 670 205"/></svg>
+          <div class="map-pin pin-jaipur"><span>♥</span><b>Jaipur</b><small>Rajasthan</small></div><div class="map-pin pin-mumbai"><span>♥</span><b>Mumbai</b><small>Maharashtra</small></div>
+          <div class="map-plane">✈</div><div class="map-distance"><span>✦</span> about 920 km <span>✦</span></div>
+          <div class="map-city-art pink-city">⌂ <i>⌂</i><i>⌂</i></div><div class="map-city-art sea-city">⌂ <i>⌂</i><i>⌂</i></div>
+          <div class="map-label">OUR LITTLE MAP OF US</div>
+        </div>
+      </div>
+      <section class="timeline-section reveal"><div class="section-title"><p class="eyebrow">ten months, a thousand little moments</p><h2>Our story, <em>still unfolding.</em></h2><p>The best details are ours to fill in. Add the memories only we know.</p></div>
+        <div class="timeline">
+          <article class="timeline-item"><span class="timeline-dot">♡</span><div class="timeline-card"><span class="timeline-label">THE BEGINNING</span><h3>When our story began</h3><p>The first page of something that means so much to me.</p><textarea aria-label="Add the beginning of your relationship story" placeholder="Add your memory here..."></textarea></div></article>
+          <article class="timeline-item"><span class="timeline-dot">✧</span><div class="timeline-card"><span class="timeline-label">OUR LITTLE THINGS</span><h3>Our special memories</h3><p>All the small, lovely moments that somehow became everything.</p><textarea aria-label="Add a special memory" placeholder="Add a memory only you two know..."></textarea></div></article>
+          <article class="timeline-item"><span class="timeline-dot">☾</span><div class="timeline-card"><span class="timeline-label">AFTER HOURS</span><h3>Late-night conversations</h3><p>The hours get late. Somehow, talking to you never gets old.</p><textarea aria-label="Add a late night memory" placeholder="Add a favourite conversation..."></textarea></div></article>
+          <article class="timeline-item"><span class="timeline-dot">♡</span><div class="timeline-card"><span class="timeline-label">US, BEING US</span><h3>Silly arguments & favourite moments</h3><p>We have our imperfect days, and so many reasons to keep choosing kindness.</p><textarea aria-label="Add your favourite moment" placeholder="Add a moment that makes you smile..."></textarea></div></article>
+          <article class="timeline-item"><span class="timeline-dot">✦</span><div class="timeline-card"><span class="timeline-label">WHAT'S AHEAD</span><h3>All the dreams still waiting</h3><p>Our favourite chapter is the one we haven't lived yet.</p><textarea aria-label="Add a future dream" placeholder="Add a dream for the two of you..."></textarea></div></article>
+        </div><p class="timeline-footnote">These notes stay in this browser on this device. Make them yours. ♡</p>
+      </section>
+      <section class="wishes-section"><div class="section-title reveal"><p class="eyebrow">if i could teleport, just for a minute</p><h2>Things I Wish <em>I Could Do Right Now</em></h2></div><div class="wish-grid">
+        <div class="wish-card reveal"><span>🤝</span><p>I wish I could hold your hand while walking.</p></div><div class="wish-card reveal"><span>💄</span><p>I wish I could surprise you with your favourite lip gloss.</p></div><div class="wish-card reveal"><span>🛍️</span><p>I wish I could take you shopping.</p></div><div class="wish-card reveal"><span>🫂</span><p>I wish I could hug you whenever you feel low.</p></div><div class="wish-card reveal"><span>🌷</span><p>I wish I could kiss your forehead and tell you everything will be okay.</p></div><div class="wish-card reveal"><span>🌙</span><p>I wish I could fall asleep beside you.</p></div><div class="wish-card reveal"><span>☀️</span><p>I wish I could see your smile every morning.</p></div>
+      </div></section>
+      <section class="long-distance reveal"><p class="eyebrow">a highly scientific report</p><h2>Long Distance Relationship:<br><em>Kartik Edition 😂</em></h2><div class="jokes-grid"><p>Jaipur mein rehkar Mumbai ki ladki ko sambhalna bhi ek full-time job hai.</p><p>Google Maps distance dikha sakta hai, par meri feelings ka distance calculate nahi kar sakta.</p><p>Aapka reply aane tak toh main 3 baar phone charge kar leta hoon.</p><p>Mumbai ki local train se fast toh mera dil aapke paas pahunchta hai.</p><p>Madam, virtual hug se kaam nahi chalega, original delivery chahiye.</p><p>Aap gussa hoti ho toh Jaipur ka weather bhi sad lagne lagta hai.</p></div><span class="joke-stamp">100%<br>boyfriend<br>certified</span></section>
+      <section class="future-section reveal"><div class="future-house"><div class="house-roof"></div><div class="house-body"><div class="house-window">♡</div><div class="house-door"></div><div class="house-window">✧</div></div><div class="house-heart">♥</div><span class="house-flower flower-left">✿</span><span class="house-flower flower-right">✿</span></div><div class="future-copy"><p class="eyebrow">a dream i hold gently</p><h2>Our someday, <em>at our own pace.</em></h2><blockquote>“One day, I don't want to count the kilometres between Jaipur and Mumbai. I want to count the beautiful mornings we spend together.”</blockquote><div class="dream-list"><span>✧ Travelling together</span><span>✧ Celebrating festivals together</span><span>✧ Going shopping</span><span>✧ Cooking together</span><span>✧ Watching movies</span><span>✧ Building our own home</span><span>✧ Growing old together</span></div></div></section>
+      <div class="journey-signoff reveal"><span>Jaipur</span><b>♥</b><span>Mumbai</span><p>Different pin codes. Same team. Always cheering for us.</p></div>
+    </section>
+
+    <section class="page" id="letter" aria-labelledby="letter-title">
+      <div class="letter-page">
+        <div class="page-heading reveal"><p class="eyebrow">the words i hope you can feel</p><h1 id="letter-title">A Letter from <em>Kartik to Vidhi</em></h1><p>No perfect words. Just my honest heart.</p></div>
+        <div class="letter-scene reveal">
+          <span class="letter-rose rose-a">🌹</span><span class="letter-rose rose-b">🌹</span><span class="letter-rose rose-c">✿</span><span class="letter-spark ls-a">✧</span><span class="letter-spark ls-b">✦</span>
+          <div class="envelope" id="envelope"><div class="envelope-back"></div><div class="letter-paper"><p class="letter-greeting">My Dearest Vidhi,</p><div class="letter-content" id="letter-content" aria-live="polite"></div></div><div class="envelope-front"></div><div class="envelope-flap"></div><div class="wax-seal">♥</div></div>
+          <button class="button button-primary letter-button" id="open-letter">Open Your Letter, My Love <span>💌</span></button>
+        </div>
+        <section class="letter-postscript reveal"><p class="eyebrow">a little postscript</p><h2>Things I love about <em>being yours.</em></h2><div class="postscript-grid"><article><span>01</span><p>Having someone I want to tell about the tiny things that happen in my day.</p></article><article><span>02</span><p>Knowing that somewhere in Mumbai, my favourite person is being wonderfully herself.</p></article><article><span>03</span><p>Getting to learn you a little more, one conversation and one laugh at a time.</p></article></div><p class="postscript-footer">No grand gesture required. Just you, being you. ♡</p></section>
+        <div class="letter-bottom"><p>Written softly, with love and no expectation of a perfect reply.</p><span>♡</span></div>
+      </div>
+    </section>
+
+    <section class="page" id="chaos" aria-labelledby="chaos-title">
+      <div class="chaos-page">
+        <div class="chaos-hero reveal">
+          <div class="chaos-copy"><p class="eyebrow">warning: extreme levels of cuteness ahead</p><h1 id="chaos-title">Kartik's Cartoon<br><em>Chaos Club!</em></h1><p>Welcome to the silly little corner of our universe where the teddy has opinions, the hearts have zero chill, and one boy is absolutely not beating the “in love” allegations.</p><button class="button button-primary" id="chaos-button">Release the Cuteness! ✨</button><span class="chaos-caption">No cartoons were emotionally prepared for Vidhi's smile.</span></div>
+          <div class="chaos-stage" id="chaos-stage" aria-label="Cute cartoon friends celebrating">
+            <div class="chaos-sun"></div><span class="chaos-cloud cc-one">☁</span><span class="chaos-cloud cc-two">☁</span><span class="chaos-star cs-one">✦</span><span class="chaos-star cs-two">✧</span>
+            <div class="mascot teddy"><span class="ear ear-left"></span><span class="ear ear-right"></span><span class="mascot-face">ʘᴥʘ</span><span class="mascot-blush"></span><span class="mascot-belly">♡</span><span class="mascot-name">Bunty the Bear</span></div>
+            <div class="mascot bunny"><span class="bunny-ear ear-left"></span><span class="bunny-ear ear-right"></span><span class="mascot-face">˶ᵔ ᵕ ᵔ˶</span><span class="bunny-bow">✿</span><span class="mascot-belly">V</span><span class="mascot-name">Vidhu's Fan Club</span></div>
+            <div class="mascot kartik-mascot"><span class="mascot-face">•ᴗ•</span><span class="mascot-belly">K</span><span class="mascot-name">Kartik, probably</span></div>
+            <span class="chaos-heart ch-one">💗</span><span class="chaos-heart ch-two">💖</span><span class="chaos-heart ch-three">💕</span><span class="chaos-heart ch-four">💘</span>
+            <div class="chaos-ground"></div><div class="chaos-speech" id="chaos-speech">Bunty: “Main toh bas yahan cookies ke liye aaya tha... phir Vidhi ki smile dekh li.”</div>
+            <span class="chaos-confetti confetti-one">✿</span><span class="chaos-confetti confetti-two">✦</span><span class="chaos-confetti confetti-three">♡</span>
+          </div>
+        </div>
+        <div class="chaos-meter reveal"><div><p class="eyebrow">officially measured by absolutely nobody</p><h2>Vidhi's <em>adorable-ness report</em></h2></div><div class="meter-track"><span id="meter-fill"></span></div><strong id="meter-label">Loading cuteness...</strong></div>
+        <section class="character-rollcall reveal"><div class="section-title"><p class="eyebrow">the gang's all here</p><h2>Meet the <em>very unserious squad.</em></h2><p>They have prepared important statements. Please let them finish.</p></div>
+          <div class="rollcall-grid">
+            <article class="rollcall-card bear-card"><div class="rollcall-avatar">🐻</div><span class="rollcall-title">Bunty the Bear</span><p>“Vidhi, aapki smile ke baad meri honey jar bhi less sweet lagti hai.”</p><button class="rollcall-button" data-quote="Bunty: “Kartik bhai, aap itna blush kyun kar rahe ho? Bear hug chahiye kya?”">Ask Bunty</button></article>
+            <article class="rollcall-card bunny-card"><div class="rollcall-avatar">🐰</div><span class="rollcall-title">Madam Hop-Hop</span><p>“Shopping list ready hai. Budget ka update Kartik se pending hai.”</p><button class="rollcall-button" data-quote="Hop-Hop: “Vidhi ne ‘just browsing’ bola hai. Kartik, wallet ko emotional support do.”">Ask Hop-Hop</button></article>
+            <article class="rollcall-card star-card"><div class="rollcall-avatar">⭐</div><span class="rollcall-title">Chotu Stardust</span><p>“Main star hoon, par Vidhi ke saamne meri bhi lighting kam pad jaati hai.”</p><button class="rollcall-button" data-quote="Chotu: “Aaj ka forecast: 100% chance of Vidhi being cute. Kartik, carry tissues for happy tears.”">Ask Chotu</button></article>
+          </div>
+        </section>
+        <section class="chaos-quiz reveal"><div class="quiz-copy"><p class="eyebrow">a quiz with extremely serious research</p><h2>Who is the <em>cutest in this universe?</em></h2><p>Choose carefully. The teddy is taking notes.</p><div class="quiz-buttons"><button data-answer="Vidhi">Vidhi, obviously ♡</button><button data-answer="Kartik">Kartik? Nice try 😌</button><button data-answer="The teddy">Bunty the Bear 🐻</button></div><p class="quiz-result" id="quiz-result" aria-live="polite">Your scientific verdict will appear here...</p></div><div class="quiz-doodle"><span class="doodle-cloud">☁</span><span class="doodle-heart">♥</span><span class="doodle-teddy">🧸</span><span class="doodle-star">✦</span><small>peer-reviewed by Bunty</small></div></section>
+        <div class="chaos-footer reveal"><span>✧</span><p>Thanks for visiting the chaos club. Please collect one virtual hug on your way out.</p><button class="hug-button" id="hug-button">Collect Hug 🫂</button><span>♡</span></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><span>made for Vidhi, from Kartik</span><span>Jaipur <b>♡</b> Mumbai</span><span>always, with love</span></footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="secret-modal" id="secret-modal" role="dialog" aria-modal="true" aria-labelledby="secret-title" hidden><div class="secret-card"><button class="modal-close" aria-label="Close message">×</button><span class="secret-icon">♥</span><p class="eyebrow">you found every little piece</p><h2 id="secret-title">And here's the biggest one.</h2><p>You found all five hearts, but the biggest one has belonged to you from the beginning.</p><span class="signature">— Kartik</span></div></div>
+  <script src="app.js"></script>
+</body>
+</html>
